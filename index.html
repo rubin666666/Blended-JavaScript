@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мій Проект</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        button {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin: 10px 5px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        #output {
+            margin-top: 20px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            background-color: #f8f9fa;
+            min-height: 100px;
+        }
+        input {
+            padding: 8px;
+            margin: 5px;
+            border: 1px solid #ddd;
+            border-radius: 3px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Привіт, Світ!</h1>
+        <p>Це простий приклад HTML та JavaScript</p>
+        
+        <div>
+            <input type="text" id="nameInput" placeholder="Введіть ваше ім'я">
+            <button onclick="sayHello()">Привітатися</button>
+            <button onclick="showTime()">Показати час</button>
+            <button onclick="clearOutput()">Очистити</button>
+        </div>
+        
+        <div>
+            <button onclick="changeColor()">Змінити колір фону</button>
+            <button onclick="showRandomNumber()">Випадкове число</button>
+        </div>
+        
+        <div id="output">
+            <p>Тут з'являтимуться результати...</p>
+        </div>
+    </div>
+
+    <script src="js/lesson-1.js"></script>
+</body>
+</html>
